@@ -1,0 +1,14 @@
+Python for API Security Research Purpose 
+
+This section documents the use of Python for practical Web API security testing and controlled automation.
+
+The objective is to develop programming skills that support API investigation, HTTP traffic analysis, vulnerability validation, and repetitive security testing.
+
+Learning Areas 1. Python Fundamentals Variables and data types Conditions and loops Functions Lists and dictionaries Error handling 2. HTTP Requests with Python GET, POST, PUT, PATCH and DELETE HTTP headers Query parameters JSON data Response analysis 3. Authentication Testing Session handling Cookies Token management Authentication behavior 4. Authorization Testing Object-level authorization Role-based access control Access control verification 5. Security Testing Automation Repetitive request execution Response comparison Status code analysis Basic security test scripts Tools and Libraries Python 3 Requests JSON Git Practical Projects 
+
+Future projects will focus on controlled API testing and security research in authorized environments.
+
+Current Status 
+
+Learning and implementation in progress.
+
