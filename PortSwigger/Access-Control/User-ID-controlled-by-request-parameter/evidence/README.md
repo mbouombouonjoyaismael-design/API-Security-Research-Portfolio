@@ -1,6 +1,8 @@
 Evidence
 
-This directory contains the technical evidence collected during the PortSwigger lab "User ID controlled by request parameter."
+This directory contains the technical evidence collected during the PortSwigger Web Security Academy lab "User ID controlled by request parameter."
+
+Lab: https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter
 
 Evidence 1 — Original HTTP Request
 
