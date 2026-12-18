@@ -1,0 +1,20 @@
+HTTP Request Analysis 1. Original Request 
+
+The original request was sent using my authenticated session.
+
+The request contained my own user identifier.
+
+2. Modified Request 
+
+I modified the user identifier while preserving my original session cookie.
+
+3. Observation 
+
+The server returned information associated with another user's account.
+
+4. Security Finding 
+
+The application failed to properly verify whether the authenticated user was authorized to access the requested resource.
+
+Important: Sensitive session cookies and personal information must never be included in public evidence.
+
