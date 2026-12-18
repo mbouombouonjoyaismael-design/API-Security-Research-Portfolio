@@ -49,7 +49,7 @@ Authentication establishes the identity of the user, but the application fails t
 7. Remediation
 
 - Implement server-side authorization checks for every sensitive resource.
-- Verify resource ownership or permissions before returning data.
+- Verify resource ownership or permissions before returning data
 - Apply authorization checks to read, update and delete operations.
 - Never rely exclusively on client-side restrictions.
 
